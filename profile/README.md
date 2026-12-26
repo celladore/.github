@@ -1,44 +1,43 @@
 <div align="center">
 
-# celladore
+# Celladore Systems
 
-**Deterministic AI Infrastructure — Multi-Modal Ingestion, Agent Orchestration, and Sovereign Gateway Telemetry.**
+**AI adoption and software modernization, with engineering discipline.**
 
-[![Website](https://img.shields.io/badge/website-celladoresystems.com-blue)](https://celladoresystems.com)
-[![GitHub Orgs](https://img.shields.io/badge/ecosystem-phoenixvc%20%7C%20neuralliquid%20%7C%20nexamesh-orange)](https://phoenixvc.tech)
+[Website](https://celladoresystems.com/) · [Discuss a project](mailto:jurie@celladoresystems.com)
 
 </div>
 
-## What We Build
+## Work with us
 
-Celladore builds modular, verifiable developer infrastructure designed for autonomous agent fleets and production venture pipelines. Built by [Jurie Smit](https://github.com/justaghost) across 2.5 years of production engineering at [Phoenix VC](https://phoenixvc.tech).
+Celladore is a founder-led engineering business based in South Africa. We help teams take a practical approach to AI: choose useful workflows, integrate them into existing systems, and put the controls in place to operate them responsibly.
 
-## Public Engines
+- **AI adoption and enablement:** evaluate use cases, develop focused pilots, and introduce AI-assisted engineering workflows with clear acceptance criteria.
+- **Software modernization:** design and implement incremental changes to existing applications, APIs, integrations and cloud infrastructure.
+- **Governed AI systems:** architect model selection, access controls, human review, observability and cost attribution around the actual business problem.
 
-| Project | What it does | License |
+Start with one defined outcome and agree on the scope, evidence of success and technical constraints before expanding the work.
+
+## Engineering toolkit
+
+Alongside engineering engagements, Celladore develops a modular toolkit for coordinating agent work, routing model requests and operating AI-enabled software. These are separate products at different stages of development, not a single generally available platform.
+
+| Product | Focus | Current stage |
 |---|---|---|
-| [**retort**](https://github.com/celladore/retort) | Core Windows-first agent-orchestration framework — agent teams, skills, quality gates, and governance | MIT |
-| [**Mill**](https://github.com/celladore/mill) · [alpha](https://mill.celladoresystems.com) | Document and media conversion workspace for deterministic local tools and authenticated API transformations. Scoped CLI after registry publication: `npx @celladore/mill --help`; bare `npx mill` is not supported. | Unlicensed |
-| [**codeflow-engine**](https://github.com/celladore/codeflow-engine) | Temporal-durable AutoPR engine — automated PR synthesis and multi-agent review crews | MIT |
-| [**tokenutil**](https://github.com/celladore/tokenutil) | Token counting and document-chunking primitives for LLM workloads | MIT |
+| [Baton](https://celladoresystems.com/baton) | Task coordination and handoffs for people and coding agents | Private beta |
+| [Sluice](https://celladoresystems.com/sluice) | Model gateway, routing policy and telemetry | Public alpha |
+| [Docket](https://celladoresystems.com/products/docket) | AI cost attribution and reconciliation | Public alpha, controlled access |
+| [Mill](https://celladoresystems.com/xtox) | Document and media conversion | Private alpha |
+| [Swashplate](https://celladoresystems.com/swashplate) | Consistent agent configuration and review policies | Private preview |
+| [Whet](https://celladoresystems.com/whet) | Durable PR and engineering workflows | Private alpha |
+| [Cognitive Mesh](https://celladoresystems.com/products/cognitive-mesh) | Bounded agent execution and governance | Alpha, source preview |
+| [Deck](https://celladoresystems.com/deck) | Desktop operations workspace | Internal early alpha |
+| [Tarmac](https://tarmac.celladoresystems.com/) | Venture opportunity and operating workspace | Early alpha |
 
-## Supporting Ecosystem Stack
+Stage labels describe product maturity and access, not repository visibility or service-level commitments. Access to private or controlled products is arranged separately.
 
-The open-source engines are backed by an integrated microservices suite deployed across Azure Container Apps:
+## Collaborate
 
-- **[Baton](https://celladoresystems.com/baton)** — The shared task graph and coordination backbone: 3-tier MCP server, bidirectional YAML sync, and cryptographic HMAC-SHA256 task leases preventing subagent collisions.
-- **[Sluice](https://celladoresystems.com/sluice)** — Sovereign OpenAI-compatible AI gateway deployed on Azure Container Apps with LiteLLM routing, 99.9% uptime SLA failover, and virtual key isolation.
-- **[Docket](https://celladoresystems.com/docket)** — Real-time AI spend telemetry, agent-level token attribution, loop containment, and FinOps budget guardrails.
-- **[Deck](https://celladoresystems.com/deck)** — Native desktop control center & operations HUD built with Tauri 2.0, React 19, and a .NET 9 sidecar.
+Interested in a focused evaluation, modernization project or AI engineering engagement? [Contact Celladore](mailto:jurie@celladoresystems.com).
 
-## Venture Ecosystem & Partner Orgs
-
-- **[Phoenix VC](https://github.com/phoenixvc)** ([phoenixvc.tech](https://phoenixvc.tech)) — Venture studio & sovereign AI architecture lab.
-- **[NeuralLiquid](https://github.com/neuralliquid)** ([neuralliquid.ai](https://neuralliquid.ai)) — Cognitive Mesh enterprise AI & quantitative intelligence.
-- **[Nexamesh](https://github.com/nexamesh)** ([nexamesh.ai](https://nexamesh.ai)) — Counter-UAS defense simulation & autonomous sensor mesh.
-
-## Get Involved
-
-Found a bug or have an idea? Open an issue on the relevant repo — our [contribution guide](https://github.com/celladore/.github/blob/main/CONTRIBUTING.md) and issue templates apply org-wide.
-
-Found a security issue? Please review our [security policy](https://github.com/celladore/.github/blob/main/SECURITY.md) rather than filing a public issue.
+For contributions to accessible repositories, use the relevant repository's issues and our [contribution guide](https://github.com/celladore/.github/blob/main/CONTRIBUTING.md). For security concerns, please use our [security policy](https://github.com/celladore/.github/blob/main/SECURITY.md) rather than filing a public vulnerability report.
